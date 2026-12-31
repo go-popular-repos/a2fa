@@ -1,6 +1,6 @@
 module github.com/csyezheng/a2fa
 
-go 1.21.2
+go 1.25.0
 
 require (
 	github.com/glebarez/sqlite v1.10.0
@@ -30,7 +30,7 @@ require (
 	github.com/stretchr/testify v1.8.4 // indirect
 	golang.org/x/crypto v0.14.0 // indirect
 	golang.org/x/sys v0.13.0 // indirect
-	golang.org/x/text v0.13.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	modernc.org/libc v1.22.5 // indirect
 	modernc.org/mathutil v1.5.0 // indirect
 	modernc.org/memory v1.5.0 // indirect
